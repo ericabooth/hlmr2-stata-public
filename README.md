@@ -8,15 +8,15 @@ statistics proposed by Nakagawa and Schielzeth (2013): the **marginal**
 R-squared, the share of outcome variance explained by the fixed effects
 alone, and the **conditional** R-squared, the share explained by the
 fixed and random effects together. These give a single, comparable
-answer to "how much does this model explain?" — a question `mixed`
-itself does not answer, since it reports no R-squared.
+answer to the question of how much of the outcome variance the model
+explains. `mixed` itself reports no R-squared.
 
 The command builds the statistics from three pieces: the variance of
 the fixed-portion linear predictor over the estimation sample, the sum
 of the random-effect variance components, and the residual variance.
 Variance components are read from `estat sd`, and `hlmr2` accepts both
 the `sd()` and `var()` parameter labels that different Stata versions
-produce, so the same do-file runs anywhere. Models with one or more
+produce, so the same do-file runs across Stata versions. Models with one or more
 nested random-effects levels are supported (for example, students
 within campuses within districts). All results are stored in `r()`, so
 the statistics are easy to collect across many models in a loop.
@@ -73,7 +73,7 @@ display "Marginal R2 = " r(r2_m) "  Conditional R2 = " r(r2_c)
 - Linear `mixed` models only; `melogit`, `mepoisson`, and other
   generalized linear mixed models are not supported.
 - For random-slope models, `hlmr2` sums the variance components and
-  ignores their covariances — an approximation of the exact formula
+  ignores their covariances. This approximates the exact formula
   (Johnson 2014). A note is printed when random slopes are detected.
   Crossed effects (`|| _all: R.x`) are intercepts and do not trigger it.
 - `hlmr2` must run on the data `mixed` was fit on. If observations were
