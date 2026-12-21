@@ -106,6 +106,14 @@ display "Marginal R2 = " r(r2_m) "  Conditional R2 = " r(r2_c)
 
 MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Eric A. Booth.
 
+## Companion book
+
+`hlmr2` is used in Chapter 7 of:
+
+Booth, E. A., and E. Teas. January 2027. *Applied Program Evaluation Using Stata:
+A Practical Workflow from Data to Deliverables*. Austin, TX: Applied Evidence Press.
+<https://ericabooth.github.io/applied-evaluation-stata/>
+
 ## Authors
 
 Eric A. Booth, Sr Researcher, Texas 2036. Support: eric.a.booth@gmail.com
