@@ -30,7 +30,7 @@ the command easy to sanity-check against `estat icc`.
 From GitHub:
 
 ```stata
-net install hlmr2, from("https://raw.githubusercontent.com/ericabooth/hlmr2-stata-public/main/") replace force
+net install hlmr2, from("https://raw.githubusercontent.com/ericabooth/hlmr2-stata-public/main/") replace
 help hlmr2
 ```
 
