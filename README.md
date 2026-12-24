@@ -114,6 +114,6 @@ Booth, E. A., and E. Teas. January 2027. *Applied Program Evaluation Using Stata
 A Practical Workflow from Data to Deliverables*. Austin, TX: Applied Evidence Press.
 <https://ericabooth.github.io/applied-evaluation-stata/>
 
-## Authors
+## Author
 
 Eric A. Booth, Sr Researcher, Texas 2036. Support: eric.a.booth@gmail.com
