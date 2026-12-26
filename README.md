@@ -25,7 +25,11 @@ the command easy to sanity-check against `estat icc`.
 
 ## Install
 
-From GitHub:
+```stata
+ssc install hlmr2
+```
+
+To install the development version from this repository instead:
 
 ```stata
 net install hlmr2, from("https://raw.githubusercontent.com/ericabooth/hlmr2-stata-public/main/") replace
